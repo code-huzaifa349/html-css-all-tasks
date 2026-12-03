@@ -1,0 +1,302 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #263238;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+.navbar {
+    background-color: #243447;
+    padding: 25px 0;
+}
+
+.navbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #63b3ed;
+}
+
+
+.home {
+    background-color: #2878b8;
+    color: white;
+    text-align: center;
+    padding: 70px 0;
+}
+
+.avatar {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+}
+
+.home h1 {
+    margin: 0;
+    font-size: 42px;
+}
+
+.home p {
+    font-size: 20px;
+    margin-bottom: 0;
+}
+
+
+.divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.divider span {
+    width: 90px;
+    height: 4px;
+    background-color: white;
+}
+
+.divider b {
+    font-size: 25px;
+}
+
+.dark-divider {
+    color: #243447;
+}
+
+.dark-divider span {
+    background-color: #243447;
+}
+
+
+.section {
+    padding: 65px 0;
+    text-align: center;
+}
+
+.section h2,
+.about h2 {
+    margin: 0;
+    font-size: 35px;
+    color: #243447;
+}
+
+
+.portfolio-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.portfolio-card {
+    width: 31%;
+}
+
+.portfolio-card img {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+}
+
+.portfolio-card img:hover {
+    opacity: 0.8;
+}
+
+
+.about {
+    background-color: #2878b8;
+    color: white;
+    text-align: center;
+}
+
+.about h2 {
+    color: white;
+}
+
+.about-row {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    text-align: left;
+    margin: 25px auto;
+    max-width: 850px;
+}
+
+.about-row p {
+    width: 50%;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.download-button {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    border: 2px solid white;
+    padding: 12px 18px;
+    border-radius: 5px;
+    font-size: 17px;
+}
+
+.download-button:hover {
+    background-color: white;
+    color: #2878b8;
+}
+
+
+.contact-form {
+    width: 70%;
+    max-width: 650px;
+    margin: 25px auto 0;
+    text-align: left;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 18px;
+    font-size: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px 8px;
+    margin-top: 7px;
+    border: none;
+    border-bottom: 2px solid #cccccc;
+    outline: none;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+
+.contact-form input:hover:valid,
+.contact-form textarea:hover:valid {
+    border-bottom: 3px solid #28a745;
+}
+
+
+.contact-form input:hover:invalid,
+.contact-form textarea:hover:invalid {
+    border-bottom: 3px solid #dc3545;
+}
+
+.contact-form button {
+    background-color: #2878b8;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #1d5f93;
+}
+
+
+.footer {
+    background-color: #243447;
+    color: white;
+    text-align: center;
+}
+
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.footer-box {
+    width: 33.33%;
+}
+
+.footer-box h3 {
+    font-size: 20px;
+}
+
+.footer-box p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.social-links a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    border: 2px solid white;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    line-height: 36px;
+    margin: 5px;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    background-color: white;
+    color: #243447;
+}
+
+.copyright {
+    background-color: #182533;
+    padding: 15px;
+}
+
+.copyright p {
+    margin: 0;
+    font-size: 14px;
+}

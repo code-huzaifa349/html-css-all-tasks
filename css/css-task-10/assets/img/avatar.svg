@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title">
+  <title id="title">Smiling cartoon avatar</title>
+  <circle cx="160" cy="160" r="154" fill="#2c3e50"/>
+  <path d="M73 299c10-54 37-81 87-81s77 27 87 81" fill="#f8f9fa"/>
+  <path d="M129 212h62v42c-8 14-20 21-31 21s-23-7-31-21z" fill="#e3ae83"/>
+  <path d="M91 149c0-62 29-100 75-100 50 0 71 39 68 102l-7 35c-7 37-35 65-63 65-30 0-57-29-65-66z" fill="#f3c49a"/>
+  <path d="M91 157c-10-39-4-75 21-101 18-20 43-29 70-25 43 6 67 42 63 95-14-6-26-18-34-34-23 21-54 31-97 29-7 9-15 21-23 36z" fill="#513b35"/>
+  <path d="M111 122c11-12 27-16 42-11" fill="none" stroke="#513b35" stroke-width="8" stroke-linecap="round"/>
+  <path d="M176 111c14-7 28-4 39 6" fill="none" stroke="#513b35" stroke-width="8" stroke-linecap="round"/>
+  <path d="M119 150c8 8 17 8 25 0" fill="none" stroke="#493733" stroke-width="6" stroke-linecap="round"/>
+  <path d="M181 150c8 8 17 8 25 0" fill="none" stroke="#493733" stroke-width="6" stroke-linecap="round"/>
+  <path d="M139 190c14 20 36 20 51 0" fill="#fff" stroke="#9c5a50" stroke-width="5" stroke-linecap="round"/>
+  <path d="M134 193c17 11 42 11 60 0" fill="none" stroke="#b94e4e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M107 232c17 22 36 31 53 31s37-10 54-31l29 20 16 48H61l17-48z" fill="#fff"/>
+  <path d="M116 225l44 39 44-39" fill="none" stroke="#e1e5e8" stroke-width="5"/>
+</svg>
