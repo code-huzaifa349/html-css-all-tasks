@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Interaction Lab</title>
+
+  <link rel="icon" type="image/png" href="./assets/icons/favicon.png">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a class="brand" href="#">Hover<span>Lab</span></a>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#flexbox">Flexbox</a></li>
+        <li><a href="#effects">Effects</a></li>
+        <li><a href="#nth-child">Pseudo Classes</a></li>
+        <li><a href="#tooltip">Tooltip</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">HTML + CSS practice</span>
+        <h1>Explore the power of CSS hover effects</h1>
+        <p>
+          A small interactive playground to practice Flexbox, transitions,
+          pseudo-elements and focus states.
+        </p>
+        <a class="hero-button" href="#flexbox">Explore examples</a>
+      </div>
+    </section>
+
+    <section id="flexbox">
+      <div class="section-heading">
+        <h2>Flexbox Cards</h2>
+        <p>Hover over a card to reveal its alternate description.</p>
+      </div>
+
+      <div class="card-container">
+
+        <article class="info-card">
+          <div class="card-icon">📦</div>
+          <h3>Flex Container</h3>
+          <p class="card-copy">
+            <span class="normal-copy">A parent element that controls the layout of its children.</span>
+            <span class="hover-copy">Try display: flex and arrange the child items.</span>
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon">↔️</div>
+          <h3>Main Axis</h3>
+          <p class="card-copy">
+            <span class="normal-copy">The primary direction in which flex items are placed.</span>
+            <span class="hover-copy">Experiment with flex-direction: row and column.</span>
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon">🎯</div>
+          <h3>Alignment</h3>
+          <p class="card-copy">
+            <span class="normal-copy">Control spacing and alignment between flex items.</span>
+            <span class="hover-copy">Explore justify-content and align-items.</span>
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="effects">
+      <div class="section-heading">
+        <h2>Creative Hover Effects</h2>
+        <p>Move your pointer over each panel to see its overlay.</p>
+      </div>
+
+      <div class="gallery">
+        <div class="gallery-panel">Card 1</div>
+        <div class="gallery-panel">Card 2</div>
+        <div class="gallery-panel">Card 3</div>
+      </div>
+    </section>
+
+    <section id="nth-child">
+      <div class="section-heading">
+        <h2>Pseudo Classes</h2>
+        <p>Different CSS selectors targeting element states and positions.</p>
+      </div>
+
+      <div class="color-container">
+        <div class="color-box">First Child</div>
+        <div class="color-box">Second Child</div>
+        <div class="color-box">Nth Child</div>
+        <div class="color-box">Last Child</div>
+      </div>
+    </section>
+
+    <section id="tooltip">
+      <div class="section-heading">
+        <h2>Pseudo-element Tooltip</h2>
+        <p>The message appears through the CSS ::after pseudo-element.</p>
+      </div>
+
+      <div class="tooltip-area">
+        <div class="tooltip">Hover over me</div>
+      </div>
+    </section>
+
+    <section id="focus">
+      <div class="section-heading">
+        <h2>Focus Pseudo-class</h2>
+        <p>Click an input field to see its focus styling.</p>
+      </div>
+
+      <form class="form-demo">
+        <input type="text" placeholder="Enter your name" aria-label="Your name">
+        <input type="email" placeholder="Enter your email" aria-label="Your email">
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Built for CSS practice · HoverLab</p>
+  </footer>
+
+</body>
+</html>
