@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Boston Globe | News</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&amp;family=Roboto+Condensed:wght@600;700&amp;family=Source+Sans+3:wght@400;600;700&amp;family=UnifrakturCook:wght@700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/icon/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="News sections">
+      <div class="nav-inner">
+        <details class="menu">
+          <summary aria-label="Open sections menu"><span class="hamburger" aria-hidden="true"></span></summary>
+          <div class="menu-panel"><a href="#sections">All sections</a><a href="#newsletter">Newsletter</a><a href="#opinion">Opinion</a></div>
+        </details>
+        <a class="nav-mark" href="#main" aria-label="Boston Globe home">B</a>
+        <div class="nav-sections">
+          <a href="#metro">Metro</a><a href="#weather">Weather</a>
+          <a href="#politics">Politics</a><a href="#sports">Sports</a>
+          <a href="#business">Business</a><a href="#culture">Arts &amp; Life</a>
+          <a href="#opinion">Opinion</a>
+        </div>
+        <a class="subscribe" href="#newsletter">Subscribe <small>Daily newsletter</small></a>
+      </div>
+    </nav>
+    <div class="masthead wrap">
+      <a class="brand" href="#main">The Boston Globe</a>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div class="trending"><strong>Trending</strong><a href="#metro">Boston</a><span>·</span><a href="#weather">Weather</a><span>·</span><a href="#sports">Celtics</a><span>·</span><a href="#business">Housing</a></div>
+    <section class="lead-grid" aria-label="Top stories">
+      <article class="lead">
+        <a class="photo hero-photo" href="#metro"><img src="images/boston.jpg" alt="Boston skyline and waterfront"></a>
+        <div class="lead-copy">
+          <span class="kicker">Metro</span>
+          <h1><a href="#metro">A changing Boston looks ahead to a new year</a></h1>
+          <p>From the waterfront to neighborhood streets, residents are shaping the city’s next chapter.</p>
+          <div class="byline">By Globe Staff <span>·</span> 6 min read</div>
+        </div>
+      </article>
+      <aside class="latest">
+        <div class="section-title"><h2>Latest News</h2><span>01</span></div>
+        <article><span class="kicker">Weather</span><h3><a href="#weather">A look at the week’s forecast across New England</a></h3><small>3 min read</small></article>
+        <article><span class="kicker">Politics</span><h3><a href="#politics">Lawmakers prepare for a busy new session</a></h3><small>5 min read</small></article>
+        <article><span class="kicker">Sports</span><h3><a href="#sports">Celtics build momentum as the season continues</a></h3><small>4 min read</small></article>
+        <article><span class="kicker">Business</span><h3><a href="#business">What’s next for Boston’s neighborhood businesses?</a></h3><small>4 min read</small></article>
+      </aside>
+    </section>
+    <section id="sections" class="more">
+      <div class="section-title"><h2>Across the Globe</h2><span>02</span></div>
+      <div class="cards">
+        <article id="metro" class="card">
+          <div class="photo"><img loading="lazy" src="images/neighborhood.jpg" alt="Residential city street"></div>
+          <span class="kicker">Metro</span><h3>Inside the neighborhoods bringing Boston together</h3><p>Community spaces are finding new life across the city.</p>
+        </article>
+        <article id="weather" class="card">
+          <div class="photo"><img loading="lazy" src="images/weather.jpg" alt="Snow in Boston Public Garden"></div>
+          <span class="kicker">Weather</span><h3>New England’s changing winter skies</h3><p>A regional outlook for the days ahead.</p>
+        </article>
+        <article id="sports" class="card">
+          <div class="photo"><img loading="lazy" src="images/basketball.jpg" alt="Basketball court"></div>
+          <span class="kicker">Sports</span><h3>On the court with Boston basketball</h3><p>Notes and stories from the hardwood.</p>
+        </article>
+        <article id="business" class="card">
+          <div class="photo"><img loading="lazy" src="images/shops.jpg" alt="Dumpling Cafe in Boston"></div>
+          <span class="kicker">Business</span><h3>Small shops, big plans for the year ahead</h3><p>Meet the people behind local storefronts.</p>
+        </article>
+      </div>
+    </section>
+    <section class="briefs">
+      <article id="politics"><span class="kicker">Politics</span><h2>At the State House</h2><p>Follow the debates and decisions shaping Massachusetts.</p></article>
+      <article id="culture"><span class="kicker">Arts &amp; Life</span><h2>Culture around Boston</h2><p>Explore the region’s museums, stages, and creative communities.</p></article>
+      <article id="opinion"><span class="kicker">Opinion</span><h2>Ideas worth reading</h2><p>Perspectives on the issues that matter to New England.</p></article>
+    </section>
+    <section id="newsletter" class="newsletter">
+      <div><span class="kicker">The Daily Brief</span><h2>Stay in the know</h2><p>Get a daily roundup of stories in your inbox.</p></div>
+      <form action="mailto:newsletter@example.com" method="post" enctype="text/plain">
+        <label for="email">Email address</label>
+        <div class="form-row"><input id="email" name="email" type="email" placeholder="you@example.com" required><button type="submit">Sign up</button></div>
+      </form>
+    </section>
+    <details class="credits">
+      <summary>Photo credits</summary>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Boston-skyline.jpg">Boston skyline</a> — Joe Valentine, CC0.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Boston_-_Acorn_Street_(48718557053).jpg">Acorn Street</a> — Ajay Suresh, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Winter_in_Boston_Public_Garden_-_IMG_8332.JPG">Winter in Boston Public Garden</a> — Daderot, CC0.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Basketball_Game_TD_Garden.jpg">Basketball Game at TD Garden</a> — EgorovaSvetlana, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Display cropped with CSS.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Dumpling_Cafe_-_Boston,_MA_-_DSC04610.jpg">Dumpling Cafe</a> — Daderot, CC0.</li>
+      </ul>
+    </details>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-watermark" aria-hidden="true">The Boston Globe</div>
+    <div class="footer-content">
+      <div class="social-bar">
+        <span>Follow us</span>
+        <a href="https://x.com/BostonGlobe" aria-label="Boston Globe on X">𝕏</a>
+        <a href="https://www.facebook.com/bostonglobe/" aria-label="Boston Globe on Facebook">f</a>
+        <a href="https://www.instagram.com/bostonglobe/" aria-label="Boston Globe on Instagram">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+      </div>
+      <div class="footer-columns">
+        <section><h2>Subscribe now</h2><a href="#newsletter">Digital Access</a><a href="#newsletter">Home Delivery</a><a href="#newsletter">Gift Subscriptions</a></section>
+        <section><h2>My account</h2><a href="https://manage.bostonglobe.com/">Log In</a><a href="https://manage.bostonglobe.com/">Manage My Account</a><a href="https://help.bostonglobe.com/">Customer Service</a><a href="https://help.bostonglobe.com/">Delivery Issues</a><a href="https://help.bostonglobe.com/">Feedback</a></section>
+        <section><h2>Contact</h2><a href="https://www.bostonglobe.com/ideas/">News Tips</a><a href="https://help.bostonglobe.com/">Help &amp; FAQs</a><a href="https://www.bostonglobe.com/">Newsroom Staff</a><a href="https://www.bostonglobemedia.com/">Advertise</a></section>
+        <section class="footer-more"><h2>More</h2><div class="more-links">
+          <a href="#newsletter">Newsletters</a><a href="#sections">View Sections</a><a href="https://www.bostonglobe.com/">Order Back Issues</a><a href="https://www.bostonglobe.com/">News In Education</a><a href="https://www.bostonglobe.com/">Search The Archives</a><a href="https://www.bostonglobe.com/">Privacy Policy</a><a href="https://www.bostonglobe.com/">Your Privacy Choices</a><a href="https://www.bostonglobe.com/">Terms Of Service</a><a href="https://www.bostonglobe.com/">Terms Of Purchase</a><a href="https://www.bostonglobemedia.com/">Career Opportunities</a><a href="https://www.bostonglobe.com/">Legal Notices</a><a href="https://www.bostonglobemedia.com/">Boston Globe Media</a>
+        </div></section>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Boston Globe Media Partners, LLC</div>
+  </footer>
+</body>
+</html>
+
+
+
+
+
+
