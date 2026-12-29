@@ -755,7 +755,6 @@ footer .legal a:hover {
     color: var(--lime)
 }
 
-/* CSS-only service details and responsive navigation */
 .service-detail {
     display: none;
     margin: 0;
