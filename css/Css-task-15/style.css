@@ -811,3 +811,16 @@ footer {
     gap: .7rem;
   }
 }
+/* Blackletter navigation mark */
+.nav .nav-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  min-width: 46px;
+  padding: 0 .55rem;
+  color: #111;
+  font: 700 2.8rem/1 var(--blackletter);
+  border-color: #111;
+}
+.nav .nav-mark:hover { color: #333; }
